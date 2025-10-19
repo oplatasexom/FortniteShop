@@ -1,0 +1,449 @@
+    //compress: true
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    @font-face {
+        font-family: 'Steppe-Book';
+        src: url('../fonts/Steppe-Book.ttf')
+    }
+
+    @font-face {
+        font-family: 'Steppe-ExtraBold';
+        src: url('../fonts/Steppe-ExtraBold.ttf')
+    }
+
+    .main-page {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .currency {
+      position: fixed;
+      right: 50px;
+      bottom: 50px;
+
+      border: #fff 1px solid;
+      border-radius: 50px;
+      padding: 15px 30px;
+
+      height: 55px;
+      min-width: 25px;
+      text-align: center;
+      font-weight: 700;
+      cursor: pointer;
+      line-height: 28px;
+      z-index: 1;
+      user-select: none;
+
+      transform: scale(1);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(0.9);
+          box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.5);
+      }
+      70% { transform: scale(1);
+        box-shadow: 0 0 0 10px rgba(255, 255, 255, 0);
+      }
+      100% { transform: scale(0.9); 
+        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.5);
+      }
+    }
+    
+
+    body {
+        background-color: #e3e3e3;
+        font-family: 'Steppe-Book', sans-serif;
+        color: #323d5b;
+    }
+
+    .header .container {
+        display: flex;
+        align-items: center;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .btn {
+        text-decoration: none;
+        background-color: #150c15;
+        border-radius: 60px;
+        width: 180px;
+        height: 60px;
+        box-sizing: border-box;
+
+        padding: 20px 50px;
+        text-align: center;
+        font-size: 18px;
+        color: #afc9bf;
+        border: 0;
+        outline: none;
+        cursor: pointer;
+
+        transition: background-color .2s linear, color .3s linear, border .2s linear;
+
+        &:hover {
+            background-color: #ded3cd;
+            color: #323d5b;
+            border: 1px #323d5b solid;
+        }
+
+    }
+
+    .header {
+        padding: 40px 0;
+    }
+
+    .logo img {
+        vertical-align: bottom;
+    }
+
+    .nav {
+        margin-left: 250px;
+    }
+
+    .nav-list {
+        list-style: none; 
+        display: flex;
+        gap: 50px;
+    }
+
+    .nav-item a {
+        font-size: 18px;
+        line-height: 130%;
+        text-decoration: none;
+        cursor: pointer;
+        color: #323d5b;
+    }
+
+    .nav-item {
+        position: relative;
+
+        &:after {
+            content: '';
+            width: 0;
+            height: 2px;
+            background-color: #150c15;
+    
+            position: absolute;
+            bottom: 0px;
+            left: 0;
+            z-index: 1;
+    
+            transition: width .3s linear;
+        }
+
+        &:hover {
+            &:after {
+                width: 100%;
+            }
+        }
+
+    }
+
+
+    .main {
+        padding-top: 161px;
+        padding-bottom: 200px;
+    }
+
+    .main-info {
+        max-width: 811px;
+    }
+
+    .main-title {
+        font-family: 'Steppe-ExtraBold', sans-serif;
+        font-size: 70px;
+        line-height: 100%;
+
+        margin-bottom: 20px;
+    }
+
+    .main-text {
+        max-width: 700px;
+        font-size: 18px;
+        line-height: 130%;
+
+        margin-bottom: 60px;
+    }
+
+    .main-img {
+        position: absolute;
+        top: 0;
+        right: 0;
+        z-index: -1;
+    }
+
+
+    .cookies {
+        position: relative;
+        padding: 100px 0;
+    }
+
+    .title {
+        text-align: center;
+        font-family: 'Steppe-ExtraBold', sans-serif;
+        font-size: 60px;
+        line-height: 100%;
+    }
+
+
+    .products {
+        display: grid;
+        grid-template-columns: repeat(3, 384px);
+        gap: 90px 24px;
+        margin-top: 110px;
+    }
+
+    .products-item {
+        background-color: #150c15;
+        color: #ded3cd;
+    }
+
+    .cookie-img {
+      height: 202px;
+      text-align: center;
+    }
+
+    .cookie-img img {
+        position: relative;
+        max-width: 100%;
+        height: 272px;
+        top: -70px;
+    }
+
+    .cookies-detals {
+        padding: 24px;
+    }
+
+    .cookie-name {
+        font-family: 'Steppe-ExtraBold', sans-serif;
+        font-size: 24px;
+        margin-bottom: 65px;
+    }
+
+    .cookie-text {
+        height: 110px;
+        font-size: 14px;
+        line-height: 120%;
+        margin-bottom: 20px;
+    }
+
+    .cookies-desc {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .cookies-price {
+        font-family: 'Steppe-ExtraBold', sans-serif;
+        font-size: 24px;
+        color: #ded3cd;
+        margin-bottom: 10px;
+    }
+
+    .cookies-weight {
+        font-size: 12px;
+    }
+
+
+
+    .btn-product {
+        display: inline-block;
+        border-radius: 10rem;
+        color: #fff;
+        padding: 20px 40px;
+        text-transform: uppercase;
+        text-align: center;
+        transition: all .3s;
+        position: relative;
+        overflow: hidden;
+        z-index: 1;
+
+        &:after {
+          content: '';
+          position: absolute;
+          bottom: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background-color: #323d5b;
+          border-radius: 10rem;
+          z-index: -2;
+        }
+
+        &:before {
+          content: '';
+          position: absolute;
+          bottom: 0;
+          left: 0;
+          width: 0%;
+          height: 100%;
+          background-color: #ded3cd;
+          transition: all .3s;
+          border-radius: 10rem;
+          z-index: -1;
+        }
+        &:hover {
+          color: #fff;
+          border: 0;
+          &:before {
+            width: 100%;
+          }
+        }
+      }
+
+      .love {
+        padding: 64px 0 150px 0;
+      }
+
+      .love-items {
+        display: flex;
+        margin-top: 40px;
+        gap: 20px;
+      }
+
+      .love-item {
+        width: 590px;
+        height: 453px;
+      }
+
+      .love-item-white {
+        background-color: #fff;
+        padding: 110px 80px;
+        color: #5d3427;
+      }
+
+      .love-title {
+        font-family: 'Steppe-ExtraBold', sans-serif;
+        font-size: 24px;
+        line-height: 110%;
+        margin-bottom: 20px;
+      }
+
+      .love-text {
+        font-size: 18px;
+        line-height: 110%;
+      }
+
+
+      .order {
+        padding-bottom: 102px;
+      }
+
+      .order .container {
+        position: relative;
+      }
+
+      .order-bg {
+        position: absolute;
+        top: 0;
+        right: calc(100% - 810px);
+        z-index: -1;
+      }
+
+      .order-block {
+        display: flex;
+        margin-top: 103px;
+        background-color: rgb(255 255 255 / 30%);
+        backdrop-filter: blur(50px);
+      }
+
+      .order-form {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-left: 50px;
+        padding: 70px 0 10px 0;
+      }
+
+      .order-btn {
+        width: 100%;
+        max-width: 350px;
+
+        &::before{
+          background-color: #006d97;
+        }
+      }
+
+      .order-text {
+        display: inline-block;
+        font-family: 'Steppe-ExtraBold', sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 130%;
+        text-align: center;
+      }
+
+      .fast-working {
+        margin-top: 15px;
+        text-decoration: underline;
+      }
+
+      .order-img {
+        height: 501px;
+        margin-left: 109px;
+      }
+
+      .order-img img {
+        position: relative;
+        height: 559px;
+        top: -59px;
+      }
+      .footer {
+        padding: 126px 0 50px 0;
+        text-align: center;
+      }
+
+      .rights {
+        margin-top: 14px;
+        font-size: 18px;
+        line-height: 130%;
+      }
+
+
+
+
+      .line1 {
+        position: absolute;
+        z-index: -1;
+        top: 0;
+        left: calc(100% - 960px);
+        opacity: .08;
+      }
+
+
+      .line2 {
+        position: absolute;
+        z-index: -1;
+        top: -40px;
+        left: 0;
+        opacity: .08;
+      }
+
+      .line3 {
+        position: absolute;
+        z-index: -1;
+        top: -920px;
+        left: 0;
+        opacity: .08;
+      }
+
+
+    
+    
+
+
+
+
+
+
+
